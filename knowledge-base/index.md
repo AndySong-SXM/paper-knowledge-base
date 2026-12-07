@@ -159,6 +159,16 @@
 | 148 | Generation and interaction dynamics of target waves in a memristive Rulkov neural network | Mao M, Sun K, Wang H, Chen X | 2026 | Chaos, Solitons and Fractals 208:118188 | 忆阻Rulkov神经网络靶波生成与相互作用动力学 | [paper_148_忆阻Rulkov神经网络靶波生成与相互作用动力学.md](paper_148_忆阻Rulkov神经网络靶波生成与相互作用动力学.md) |
 | 149 | Grid multi-structure hyperchaotic attractors in discrete memristive Hopfield neural network with multi-level logic pulse stimulation | Wang C, Gong Z, Deng Q | 2026 | Nonlinear Dynamics 114:598 | 多级逻辑脉冲激励离散忆阻HNN网格多结构超混沌吸引子 | [paper_149_多级逻辑脉冲离散忆阻HNN网格多结构超混沌吸引子.md](paper_149_多级逻辑脉冲离散忆阻HNN网格多结构超混沌吸引子.md) |
 | 150 | Reality-Preserving Multiple Parameter Discrete Fractional Angular Transform and Its Application to Color Image Encryption | Kang X, Ming A, Tao R | 2019 | IEEE TCSVT 29(6) | 保实多参数离散分数阶角变换与彩色图像加密 | [paper_150_保实多参数离散分数阶角变换与彩色图像加密.md](paper_150_保实多参数离散分数阶角变换与彩色图像加密.md) |
+| 151 | Initial-offset boosted multistability in a novel memristor-regulated hyperchaotic neuron model | Ma T, Mou J, Chen W | 2026 | Nonlinear Dynamics 114:1081 | 新型忆阻器调控超混沌神经元初始偏移增强多稳态 | [paper_151_新型忆阻器调控超混沌神经元初始偏移增强多稳态.md](paper_151_新型忆阻器调控超混沌神经元初始偏移增强多稳态.md) |
+| 152 | Hyperchaotic fractional-order image encryption with Knight's tour scrambling for satellite imagery | Mamdouh E, Aboshousha A, Alexan W | 2026 | Scientific Reports 16:19792 | 骑士巡游混淆超混沌分数阶卫星图像加密 | [paper_152_骑士巡游混淆超混沌分数阶卫星图像加密.md](paper_152_骑士巡游混淆超混沌分数阶卫星图像加密.md) |
+| 153 | Dynamics and disordered spiral waves of a discrete bi-membrane neuron-like array with memristive Josephson currents and its applications for image encryption | Feng X, Wu F, Ma J | 2025 | Sci China Tech Sci 68(11):2120402 | 离散双膜类神经元阵列忆阻Josephson电流无序螺旋波与图像加密 | [paper_153_离散双膜类神经元阵列忆阻Josephson无序螺旋波与图像加密.md](paper_153_离散双膜类神经元阵列忆阻Josephson无序螺旋波与图像加密.md) |
+| 154 | Design and Performance Analysis of Discrete Memristive Hyperchaotic Systems With Stuffed Cube Attractors and Ultraboosting Behaviors | Lai Q, Yang L, Chen G | 2024 | IEEE Trans. Ind. Electron. 71(7):7819-7828 | 填充立方体吸引子与超增强行为的离散忆阻超混沌系统 | [paper_154_填充立方体吸引子超增强离散忆阻超混沌系统.md](paper_154_填充立方体吸引子超增强离散忆阻超混沌系统.md) |
+| 155 | Dynamics analysis and hardware implementation of multi-scroll hyperchaotic hidden attractors based on locally active memristive Hopfield neural network | Tang D, Wang C, Lin H, Yu F | 2024 | Nonlinear Dynamics 112:1511-1527 | 局部主动忆阻HNN多涡卷超混沌隐藏吸引子动力学与硬件实现 | [paper_155_局部主动忆阻HNN多涡卷超混沌隐藏吸引子动力学与硬件实现.md](paper_155_局部主动忆阻HNN多涡卷超混沌隐藏吸引子动力学与硬件实现.md) |
+| 156 | A family of image encryption schemes based on hyperchaotic system and cellular automata neighborhood | Lai Q, Liu Y | 2025 | Sci China Tech Sci 68(3):1320401 | 基于超混沌系统与元胞自动机邻域的图像加密方案族 | [paper_156_基于超混沌系统与元胞自动机邻域的图像加密方案族.md](paper_156_基于超混沌系统与元胞自动机邻域的图像加密方案族.md) |
+| 157 | Discrete Exponential Memristor-Coupled Multistable Hyperchaotic Attractor | Wu Q, Chen J, Wang Y, Dong F, Long Y | 2026 | Mathematics 14(10):1648 | 离散指数忆阻器耦合的多稳态超混沌吸引子 | [paper_157_离散指数忆阻器耦合多稳态超混沌吸引子.md](paper_157_离散指数忆阻器耦合多稳态超混沌吸引子.md) |
+| 158 | A Second-Order Memristor Method to Construct Memristive Neural Networks With Multi-Butterfly and Multi-Scroll Dynamics | Lin H, Deng X, Zhang Y, Min G | 2026 | IEEE TCAS-I 73(7):4840-4852 | 二阶忆阻器方法构造多蝴蝶多涡卷忆阻神经网络 | [paper_158_二阶忆阻器方法构造多蝴蝶多涡卷忆阻神经网络.md](paper_158_二阶忆阻器方法构造多蝴蝶多涡卷忆阻神经网络.md) |
+| 159 | Color image encryption scheme based on a single attractor hyperchaotic system and Go rules | Zhang X, Liu G, Niu Y, Zou C | 2025 | Nonlinear Dynamics 113:13885-13911 | 单吸引子超混沌系统与围棋规则的彩色图像加密 | [paper_159_基于单吸引子超混沌系统与围棋规则的彩色图像加密方案.md](paper_159_基于单吸引子超混沌系统与围棋规则的彩色图像加密方案.md) |
+| 160 | A discrete memristive cyclic Hopfield neural network with multi-cavity-like attractors and application in secure communication | Yang G, Wang C, Deng Q | 2026 | Neural Networks 201:108953 | 多腔式吸引子离散忆阻循环HNN与HE-DCSK安全通信 | [paper_160_多腔式吸引子离散忆阻循环Hopfield神经网络与安全通信.md](paper_160_多腔式吸引子离散忆阻循环Hopfield神经网络与安全通信.md) |
 
 ---
 ## 🔬 研究方向脉络
@@ -762,6 +772,7 @@ Julia分形过程 (Gaston Julia, 1919)
 - [2026-11-07](updates/2026-11-07.md) — paper_130（高LE离散忆阻超混沌映射）；130 节点总表统一更新至 130（补登 122–130）
 - [2026-11-17](updates/2026-11-17.md) — paper_140（忆阻耦合异质神经网络空间多结构隐藏吸引子）；140 节点总表统一更新至 140（补登 131–140）
 - [2026-11-27](updates/2026-11-27.md) — paper_150（保实多参数离散分数阶角变换彩色图像加密）；150 节点总表统一更新至 150（补登 141–150）
+- [2026-12-08](updates/2026-12-08.md) — paper_160（多腔式吸引子离散忆阻循环 HNN 与 HE-DCSK 安全通信）；160 节点总表统一更新至 160（补登 151–160）
 - [历史更新归档（2026-06-07 ~ 2026-07-26）](updates/history.md)
 
-*最后更新：2026-11-27（论文总数 150 篇，论文表统一更新至 150）*
+*最后更新：2026-12-08（论文总数 160 篇，论文表统一更新至 160）*
