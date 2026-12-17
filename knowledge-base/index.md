@@ -169,6 +169,16 @@
 | 158 | A Second-Order Memristor Method to Construct Memristive Neural Networks With Multi-Butterfly and Multi-Scroll Dynamics | Lin H, Deng X, Zhang Y, Min G | 2026 | IEEE TCAS-I 73(7):4840-4852 | 二阶忆阻器方法构造多蝴蝶多涡卷忆阻神经网络 | [paper_158_二阶忆阻器方法构造多蝴蝶多涡卷忆阻神经网络.md](paper_158_二阶忆阻器方法构造多蝴蝶多涡卷忆阻神经网络.md) |
 | 159 | Color image encryption scheme based on a single attractor hyperchaotic system and Go rules | Zhang X, Liu G, Niu Y, Zou C | 2025 | Nonlinear Dynamics 113:13885-13911 | 单吸引子超混沌系统与围棋规则的彩色图像加密 | [paper_159_基于单吸引子超混沌系统与围棋规则的彩色图像加密方案.md](paper_159_基于单吸引子超混沌系统与围棋规则的彩色图像加密方案.md) |
 | 160 | A discrete memristive cyclic Hopfield neural network with multi-cavity-like attractors and application in secure communication | Yang G, Wang C, Deng Q | 2026 | Neural Networks 201:108953 | 多腔式吸引子离散忆阻循环HNN与HE-DCSK安全通信 | [paper_160_多腔式吸引子离散忆阻循环Hopfield神经网络与安全通信.md](paper_160_多腔式吸引子离散忆阻循环Hopfield神经网络与安全通信.md) |
+| 161 | Discrete memristive heterogeneous Hopfield neural network: modeling, dynamics and medical image encryption application | Zou H, Lu Y, Li W, Li W, Chai X | 2026 | Expert Systems With Applications 312:131457 | 异构忆阻Hopfield神经网络建模动力学及医学图像加密 | [paper_161_异构忆阻Hopfield神经网络医学图像加密.md](paper_161_异构忆阻Hopfield神经网络医学图像加密.md) |
+| 162 | Multitopological chaotic/hyperchaotic discrete memristive map and its application in secure communication | Di J, Zhang S, Sun R, Gao X, Wu Q | 2026 | Chaos, Solitons and Fractals 209:118520 | 多拓扑混沌超混沌离散忆阻映射与FO-DCSK保密通信 | [paper_162_多拓扑混沌超混沌离散忆阻映射与FO-DCSK保密通信.md](paper_162_多拓扑混沌超混沌离散忆阻映射与FO-DCSK保密通信.md) |
+| 163 | Offset boosting-dominated on-demand multistability editing in memristive neural network | Li Y, Zhang S, Wang Y, Lei T, Liu Q, Yao Y, Chen B | 2026 | Chaos, Solitons and Fractals 208:118267 | 偏移增强主导的忆阻神经网络按需多稳态编辑 | [paper_163_偏移增强按需编辑忆阻神经网络网格多稳态.md](paper_163_偏移增强按需编辑忆阻神经网络网格多稳态.md) |
+| 164 | New conditions for global exponential synchronization of impulsive chaotic neural networks with multiple time-varying leakages and transmission delays and secure communication | Chen G, Wang Y, Zhang X | 2025 | Chaos, Solitons and Fractals 191:115842 | 脉冲混沌神经网络多时变时滞全局指数同步与保密通信 | [paper_164_脉冲混沌神经网络多时变时滞全局指数同步与保密通信.md](paper_164_脉冲混沌神经网络多时变时滞全局指数同步与保密通信.md) |
+| 165 | Multiplicative non-saturated flux-controlled fractional-order memristive chaotic system: order-modulated dynamics and secure communication | Guo Y, Zhang X, Zhong S, Jia M | 2026 | Nonlinear Dynamics 114:1147 | 乘法型非饱和磁通控制分数阶忆阻混沌系统阶次调制与安全通信 | [paper_165_乘法型非饱和磁通控制分数阶忆阻混沌系统阶次调制与安全通信.md](paper_165_乘法型非饱和磁通控制分数阶忆阻混沌系统阶次调制与安全通信.md) |
+| 166 | Dynamical analysis of extreme multistability and homogeneous attractors in spatially multi-structure Hopfield neural networks coupled by ISRU memristors | Sun J, Shen M, Wang Z, Wang Y | 2026 | Chaos, Solitons and Fractals 209:118421 | 基于ISRU忆阻器耦合的空间多结构HNN极端多稳态齐次吸引子 | [paper_166_基于ISRU忆阻器耦合的空间多结构Hopfield神经网络极端多稳态齐次吸引子.md](paper_166_基于ISRU忆阻器耦合的空间多结构Hopfield神经网络极端多稳态齐次吸引子.md) |
+| 167 | Hybrid residual reservoir computing using dynamic memristor for time series prediction | Xie J, Liu B | 2026 | Chaos, Solitons and Fractals 205:117866 | 动态忆阻混合残差储备池计算时间序列预测 | [paper_167_动态忆阻混合残差储备池计算时间序列预测.md](paper_167_动态忆阻混合残差储备池计算时间序列预测.md) |
+| 168 | Design of spatially multi-structure attractors in discrete memristive Hopfield neural networks | Tang Y, Feng X, Zhao T, Du B | 2026 | Chaos, Solitons and Fractals 206:117916 | 离散忆阻Hopfield神经网络空间多结构吸引子设计 | [paper_168_离散忆阻Hopfield神经网络空间多结构吸引子的设计.md](paper_168_离散忆阻Hopfield神经网络空间多结构吸引子的设计.md) |
+| 169 | Delay-coupled multi-branch reservoir computing with cross-pooled interactions for long-horizon chaotic dynamics forecasting | Ye Z, Zhang G | 2026 | Chaos, Solitons and Fractals 213:119214 | 延迟耦合多分支储备池计算跨池交互长时域混沌预测 | [paper_169_延迟耦合多分支储备池计算跨池交互长时域混沌动力学预测.md](paper_169_延迟耦合多分支储备池计算跨池交互长时域混沌动力学预测.md) |
+| 170 | When more data become less informative: Finite-precision periodicization and collapse of forecast-error Lyapunov estimates | Velichko A, Pham V-T | 2026 | Chaos, Solitons and Fractals 213:119363 | 有限精度周期化与预报误差Lyapunov估计崩塌（方程无关可靠性） | [paper_170_数据越多信息越少有限精度周期化与预报误差Lyapunov估计崩塌.md](paper_170_数据越多信息越少有限精度周期化与预报误差Lyapunov估计崩塌.md) |
 
 ---
 ## 🔬 研究方向脉络
@@ -773,6 +783,7 @@ Julia分形过程 (Gaston Julia, 1919)
 - [2026-11-17](updates/2026-11-17.md) — paper_140（忆阻耦合异质神经网络空间多结构隐藏吸引子）；140 节点总表统一更新至 140（补登 131–140）
 - [2026-11-27](updates/2026-11-27.md) — paper_150（保实多参数离散分数阶角变换彩色图像加密）；150 节点总表统一更新至 150（补登 141–150）
 - [2026-12-08](updates/2026-12-08.md) — paper_160（多腔式吸引子离散忆阻循环 HNN 与 HE-DCSK 安全通信）；160 节点总表统一更新至 160（补登 151–160）
+- [2026-12-18](updates/2026-12-18.md) — paper_170（有限精度周期化与预报误差 Lyapunov 估计崩塌，方程无关可靠性方法论）；170 节点总表统一更新至 170（补登 161–170）
 - [历史更新归档（2026-06-07 ~ 2026-07-26）](updates/history.md)
 
-*最后更新：2026-12-08（论文总数 160 篇，论文表统一更新至 160）*
+*最后更新：2026-12-18（论文总数 170 篇，论文表统一更新至 170）*
