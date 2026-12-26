@@ -179,6 +179,16 @@
 | 168 | Design of spatially multi-structure attractors in discrete memristive Hopfield neural networks | Tang Y, Feng X, Zhao T, Du B | 2026 | Chaos, Solitons and Fractals 206:117916 | 离散忆阻Hopfield神经网络空间多结构吸引子设计 | [paper_168_离散忆阻Hopfield神经网络空间多结构吸引子的设计.md](paper_168_离散忆阻Hopfield神经网络空间多结构吸引子的设计.md) |
 | 169 | Delay-coupled multi-branch reservoir computing with cross-pooled interactions for long-horizon chaotic dynamics forecasting | Ye Z, Zhang G | 2026 | Chaos, Solitons and Fractals 213:119214 | 延迟耦合多分支储备池计算跨池交互长时域混沌预测 | [paper_169_延迟耦合多分支储备池计算跨池交互长时域混沌动力学预测.md](paper_169_延迟耦合多分支储备池计算跨池交互长时域混沌动力学预测.md) |
 | 170 | When more data become less informative: Finite-precision periodicization and collapse of forecast-error Lyapunov estimates | Velichko A, Pham V-T | 2026 | Chaos, Solitons and Fractals 213:119363 | 有限精度周期化与预报误差Lyapunov估计崩塌（方程无关可靠性） | [paper_170_数据越多信息越少有限精度周期化与预报误差Lyapunov估计崩塌.md](paper_170_数据越多信息越少有限精度周期化与预报误差Lyapunov估计崩塌.md) |
+| 171 | An Anti-Degradation Chaotic Map and Its Statistical Robustness Analysis | Liu J, Sun K, Wang H, Liu W | 2025 | IEEE TIE 72(12):14533-14542 | 结构免疫型抗退化混沌映射与RoE统计鲁棒性分析 | [paper_171_一种抗退化混沌映射及其统计鲁棒性分析.md](paper_171_一种抗退化混沌映射及其统计鲁棒性分析.md) |
+| 172 | Finite-/Fixed-Time Synchronization of Coupled Memristive Neural Networks With Actuator Nonlinearity and Applications in Secure Communication | Wang M, Zhu S, Luo W, Zhang Z | 2025 | IEEE TCAS-I 72(8):4334-4345 | 执行器非线性下耦合忆阻NN有限/固定时间同步与保密通信 | [paper_172_忆阻神经网络执行器非线性有限固定时间同步与保密通信.md](paper_172_忆阻神经网络执行器非线性有限固定时间同步与保密通信.md) |
+| 173 | A delay-disturbance method to counteract the dynamical degradation of digital chaotic systems and its application | Li B, Sun K, Wang H, Liu W | 2024 | Chaos, Solitons and Fractals 182:114843 | 参数扰动+延迟反馈(PP&DF)反退化与图像加密 | [paper_173_抗数字混沌动力学退化的延迟扰动方法及其应用.md](paper_173_抗数字混沌动力学退化的延迟扰动方法及其应用.md) |
+| 174 | Generating Grid Multiscroll Memristive Chua's Circuit and Its Predefined-Time Synchronization for Secure Communication | Lai Q, Liu Y, Liu F, Zhao X-W | 2025 | IEEE TCAS-I 72(10):5947-5956 | 网格多涡卷忆阻Chua电路与预设时间同步保密通信 | [paper_174_网格多涡卷忆阻Chua电路与预设时间同步保密通信.md](paper_174_网格多涡卷忆阻Chua电路与预设时间同步保密通信.md) |
+| 175 | Analysis and resistance of dynamic degradation of digital chaos via functional graphs | Fan C, Ding Q | 2021 | Nonlinear Dynamics 103:1081-1097 | 功能图/状态映射网络精确诊断与QCG满周期反退化 | [paper_175_基于功能图的数字混沌动态退化分析与抑制.md](paper_175_基于功能图的数字混沌动态退化分析与抑制.md) |
+| 176 | A novel perturbation method to reduce the dynamical degradation of digital chaotic maps | Liu L, Xiang H, Li X | 2021 | Nonlinear Dynamics 103:1099-1115 | 事件触发式恒定/变扰动反退化方法 | [paper_176_降低数字混沌映射动力学退化的新扰动方法.md](paper_176_降低数字混沌映射动力学退化的新扰动方法.md) |
+| 177 | A novel algorithm to analyze the dynamics of digital chaotic maps in finite-precision domain | Fan C, Ding Q | 2023 | Chinese Physics B 32:010501 | 状态映射图连通子图分解与PCLA周期环定位 | [paper_177_有限精度域下数字混沌映射动力学分析的新方法.md](paper_177_有限精度域下数字混沌映射动力学分析的新方法.md) |
+| 178 | On the Dynamical Degradation of Digital Piecewise Linear Chaotic Maps | Li S, Chen G, Mou X | 2005 | International Journal of Bifurcation and Chaos 15(10):3119-3151 | 数字混沌退化可计算定量指标与算法/算术视角奠基 | [paper_178_数字分段线性混沌映射的动力学退化.md](paper_178_数字分段线性混沌映射的动力学退化.md) |
+| 179 | Dynamic Analysis of Digitized Chaotic System and Algorithm Design of Pseudorandom Sequence Generation | Wang C (导师 Ding Q) | 2020 | 黑龙江大学工学博士学位论文 | 数字化混沌两大固有限制与级联/扰动/布尔函数三类PRNG构造法 | [paper_179_数字化混沌系统的动力学分析与伪随机序列生成算法设计.md](paper_179_数字化混沌系统的动力学分析与伪随机序列生成算法设计.md) |
+| 180 | Research on Theory of Non-degenerate Chaotic System and Applications of Stream Cipher | Zheng J (导师 Hu H) | 2021 | 华中科技大学工学博士学位论文 | 模数混合/广义符号动力学严格证明无退化数字混沌与序列密码 | [paper_180_无退化混沌系统的理论及其在序列密码中的应用研究.md](paper_180_无退化混沌系统的理论及其在序列密码中的应用研究.md) |
 
 ---
 ## 🔬 研究方向脉络
@@ -784,6 +794,7 @@ Julia分形过程 (Gaston Julia, 1919)
 - [2026-11-27](updates/2026-11-27.md) — paper_150（保实多参数离散分数阶角变换彩色图像加密）；150 节点总表统一更新至 150（补登 141–150）
 - [2026-12-08](updates/2026-12-08.md) — paper_160（多腔式吸引子离散忆阻循环 HNN 与 HE-DCSK 安全通信）；160 节点总表统一更新至 160（补登 151–160）
 - [2026-12-18](updates/2026-12-18.md) — paper_170（有限精度周期化与预报误差 Lyapunov 估计崩塌，方程无关可靠性方法论）；170 节点总表统一更新至 170（补登 161–170）
+- [2026-12-27](updates/2026-12-27.md) — paper_180（无退化混沌系统的理论及其在序列密码中的应用研究，模数混合+广义符号动力学）；180 节点总表统一更新至 180（补登 171–180）
 - [历史更新归档（2026-06-07 ~ 2026-07-26）](updates/history.md)
 
-*最后更新：2026-12-18（论文总数 170 篇，论文表统一更新至 170）*
+*最后更新：2026-12-27（论文总数 180 篇，论文表统一更新至 180）*
